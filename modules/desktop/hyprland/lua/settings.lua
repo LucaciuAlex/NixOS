@@ -64,7 +64,7 @@ hl.config({
 	end)(),
 	general = {
 		gaps_in = 5,
-		gaps_out = 8, -- Use 8 for perfect multiple of cell size
+		gaps_out = 1, -- Use 8 for perfect multiple of cell size
 		border_size = 2,
 		col = {
 			active_border = {
