@@ -15,6 +15,7 @@
     hunspell
     hunspellDicts.en_US
     hunspellDicts.ro_RO
+    opencode
 
     # All-in-one front-end for emulators
     (retroarch.withCores (
