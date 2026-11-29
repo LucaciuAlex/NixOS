@@ -34,7 +34,7 @@
 
   # Mount the remote NASty directory locally to /fs
   fileSystems."/NASty" = {
-    device = "192.168.1.7:/fs/Cloud/myCloud";
+    device = "100.82.18.99:/fs/Cloud/myCloud";
     fsType = "nfs";
     options = [
       "x-systemd.automount"
@@ -43,9 +43,10 @@
       "soft"
       "timeo=30"
       "retrans=2"
+      "_netdev"
     ];
   };
-
+  
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/ea537a6c-7729-4fb9-9663-d40116d98449";
     fsType = "btrfs";
