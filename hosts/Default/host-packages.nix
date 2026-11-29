@@ -11,7 +11,10 @@
     vlc
     doublecmd
     nixfmt
-    
+    libreoffice-qt
+    hunspell
+    hunspellDicts.en_US
+    hunspellDicts.ro_RO
 
     # All-in-one front-end for emulators
     (retroarch.withCores (
